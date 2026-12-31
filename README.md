@@ -1,50 +1,26 @@
-# Hi, I'm Joe 👋
+# Joseph DeWeese
 
-**Indie iOS Developer** — SwiftUI · HealthKit · watchOS · Springfield, MO
+Indie developer building native iPhone and Apple Watch apps with Swift and SwiftUI.
 
----
+## Currently building
 
-### 🔨 Currently building
+**PulseAnvil**: a privacy-first fitness tracker for iPhone and Apple Watch. It uses HealthKit for workout and heart-rate data, SwiftData with CloudKit for storage and sync, and StoreKit 2 for its Premium subscription. It is heading toward the App Store.
 
-**PulseAnvil** — a HealthKit-powered fitness tracker with a native Apple Watch companion app, heading toward App Store launch. Built with SwiftUI, designed for real workouts on real hardware (Apple Watch Ultra 2).
+## What I work on
 
----
+- HealthKit integration: reading, writing, and syncing health and workout data
+- watchOS apps and iPhone–Watch sync with WatchConnectivity
+- SwiftUI architecture, accessibility, and subscription flows
+- Keeping health data on the user's own devices
 
-### About me
+## Stack
 
-Self-taught iOS developer with 6 years of SwiftUI experience. I build focused, health-forward apps that feel native on every Apple platform. I care about clean architecture, great UX, and shipping things that actually work on a device.
+Swift · SwiftUI · HealthKit · SwiftData · CloudKit · WatchConnectivity · StoreKit 2 · Xcode
 
-- 🏋️ Fitness & health apps are my domain
-- ⌚ Deep in watchOS + HealthKit development
-- 📍 Based in Missouri, building under **TrueNorthTactics**
-- 🚀 Solo indie dev — from architecture to App Store
+## Background
 
----
+Self-taught iOS developer, based in Missouri, building under TrueNorthTactics. Also a weld engineer and a veteran.
 
-### 🛠 Stack
+## Contact
 
-![Swift](https://img.shields.io/badge/Swift-FA7343?style=flat-square&logo=swift&logoColor=white)
-![SwiftUI](https://img.shields.io/badge/SwiftUI-0076D6?style=flat-square&logo=swift&logoColor=white)
-![watchOS](https://img.shields.io/badge/watchOS-1C1C1E?style=flat-square&logo=apple&logoColor=white)
-![HealthKit](https://img.shields.io/badge/HealthKit-FF2D55?style=flat-square&logo=apple&logoColor=white)
-![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat-square&logo=xcode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
----
-
-### Focus areas
-
-- **HealthKit integration** — reading, writing, syncing health data
-- **watchOS architecture** — shared code, target membership, conditional compilation
-- **SwiftUI patterns** — clean MVVM, accessibility, premium subscription flows
-
----
-
-### GitHub Stats
-
-![Joe's GitHub stats](https://github-readme-stats.vercel.app/api?username=Joe-dev574&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Joe-dev574&layout=compact&hide_border=true&theme=default)
-
----
-
-*Open to indie collabs and conversations about iOS development.*
+The best way to reach me is through GitHub.
